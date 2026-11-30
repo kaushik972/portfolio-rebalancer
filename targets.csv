@@ -1,0 +1,6 @@
+asset,target_pct,min_pct,max_pct
+US_EQUITY,40,35,45
+INTL_EQUITY,20,15,25
+BONDS,25,20,30
+GOLD,10,5,12
+CASH,5,2,10
